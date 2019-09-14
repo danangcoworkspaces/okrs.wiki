@@ -1,1 +1,1 @@
-Welcome to the okrs wiki!
+Welcome to the OKRs wiki!
